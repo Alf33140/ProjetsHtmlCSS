@@ -1,0 +1,52 @@
+.navbar{
+    background-image:url(Images/image.png);/*definit mon image de fond*/
+    height: 100%;/*permet de dire de remplir 100% de son conteneur*/
+    background-attachment: fixed;/*fixe l'image de fond au scroll*/
+    background-position: center; /**positionne l'image de fond au centre*/
+    background-repeat: no-repeat;/*empeche la répétition de l'image*/
+    background-size: cover; /*redimensionne l'image pour couvrir l'intégralité de l'element*/
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: flex-end;
+    color: red;
+}
+.row1{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(0, 153, 255);
+    color: Black;
+    margin-top: 10%;
+    margin-bottom: 1%;
+}
+.row2{
+    display: flex;
+    justify-content: space-around;
+    background-color: blue;
+    color: White;
+    border-color:1px solid  white;
+    margin-bottom: 1%;
+
+}
+.row3{
+    display: flex;
+    justify-content: space-between;
+    background-color: red;
+    margin-bottom: 1%;
+
+}
+.row4{
+    display: flex;
+    justify-content: space-around;
+    background-color: green;
+    margin-bottom: 1%;
+}
+.line1{
+    display: flex;
+    justify-content: space-around;
+    background-color: yellow;
+    border: 3px solid #000000;
+}
+.Box1{
+    border: 1px solid white;
+}
